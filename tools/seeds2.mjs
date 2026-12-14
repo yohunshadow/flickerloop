@@ -1,6 +1,7 @@
-// Flickerloop2 seed loops. Single source of truth: generates
-//   flickerloop2/seeds_extra.gno  (realm seeds)
-//   web/src/data/seeds2.json      (web snapshot, not yet on-chain)
+// Flickerloop seed loops (the six extra tavern loops). Generates
+//   history/flickerloop2/seeds_extra.gno  (unpadded seed source; tools/prepad_seeds.py
+//                                        turns it into the pre-padded realm/seeds*.gno)
+//   web/src/data/seeds2.json                (offline fallback copy for the web hall)
 // Run: node tools/seeds2.mjs
 import fs from "node:fs";
 import path from "node:path";
@@ -235,7 +236,7 @@ for (const l of loops) {
   gno += "\t\t},\n\t},\n";
 }
 gno += "}\n";
-const gdir = path.join(ROOT, "flickerloop2");
+const gdir = path.join(ROOT, "history/flickerloop2");
 if (fs.existsSync(gdir)) fs.writeFileSync(path.join(gdir, "seeds_extra.gno"), gno);
 const wdir = path.join(ROOT, "web/src/data");
 fs.mkdirSync(wdir, { recursive: true });

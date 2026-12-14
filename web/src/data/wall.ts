@@ -13,12 +13,11 @@ const pad = (f: string, w: number, h: number) => {
 };
 
 /**
- * NOT YET ON-CHAIN: the six extra tavern loops from flickerloop2's seeds
- * (tools/seeds2.mjs -> src/data/seeds2.json). They are only mixed into the
- * hall while it points at the original flickerloop realm, so the wall looks
- * full before flickerloop2 is deployed. Once the hall points at flickerloop2
- * (VITE_REALM_PATH or ?realm=), these same loops come live from the chain and
- * this snapshot copy is skipped.
+ * The six extra tavern loops (tools/seeds2.mjs -> src/data/seeds2.json), kept
+ * as an offline copy. They are only mixed in when the hall points at the
+ * first realm, .../flickerloop, which has just the two original loops, and
+ * are marked as not on-chain. The default realm, flickerloop3, already holds
+ * all eight loops on-chain, so nothing is mixed in there.
  */
 function extraSeedLoops(wall: Wall): Loop[] {
   const deployer = wall.realm.split("/")[2] || "";

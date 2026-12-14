@@ -1,3 +1,10 @@
+node_modules/
+dist/
 deploy/
-*.log
 exports/
+web/shots/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example

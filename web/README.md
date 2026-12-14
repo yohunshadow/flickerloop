@@ -25,14 +25,15 @@ If the RPC can't be reached, the hall uses `src/data/snapshot.json` (refresh it 
 ## Point it at another realm
 
 ```
-VITE_REALM_PATH=gno.land/r/<address>/flickerloop2 npm run build
+VITE_REALM_PATH=gno.land/r/<address>/<package> npm run build
 ```
 
-or at runtime: `?realm=gno.land/r/<address>/flickerloop2&rpc=https://rpc.gno.land:443&gnoweb=https://gno.land&chain=gnoland-1`.
+or at runtime: `?realm=gno.land/r/<address>/<package>&rpc=https://rpc.gno.land:443&gnoweb=https://gno.land&chain=gnoland-1`.
 See `.env.example`.
 
-While it points at the original `flickerloop` realm, the six extra loops written for
-`flickerloop2` (`../tools/seeds2.mjs`) are mixed in from `src/data/seeds2.json`.
+By default it reads the live testnet realm `flickerloop3`, which already holds all eight loops.
+Only if it is pointed at the first realm, `.../flickerloop` (two seeded loops), the six extra
+tavern loops (`../tools/seeds2.mjs`) are mixed in from `src/data/seeds2.json`, marked as not on-chain.
 
 ## Develop
 

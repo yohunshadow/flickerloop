@@ -5,7 +5,7 @@
 set -uo pipefail
 KEYHOME="${KEYHOME:-/tmp/flk-devkeys}"
 REMOTE="${REMOTE:-127.0.0.1:26657}"
-PKG="${PKG:-gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/flickerloop}"
+PKG="${PKG:-gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/flickerloop3}"
 
 call() { # call <key> <func> [args...]
   local key=$1 fn=$2; shift 2

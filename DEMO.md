@@ -26,7 +26,7 @@ Goal: in under 90 seconds a judge should see the wall move, see a jam fold and u
 | 0:38-0:55 | Jam: split screen of three terminals each running `DrawSlot`. Between them, the jam page showing only the folded bottom edges. On the last slot, cut to the completed loop playing. | VO: "Or open a jam: an exquisite corpse for animation. Every address draws one frame and only sees the edges of the others. The last frame unfolds the film." |
 | 0:55-1:05 | `Applaud` from a second account, then `:top`. Then `Mint`, and the credits list: slots, artists, "Minted as FLKR #...". | VO: "One clap per person. The host can mint the finished loop as a GRC721 token, with every artist recorded." |
 | 1:05-1:15 | Editor with `actions.gno` (the `caller(cur)` check), then the terminal running `gno test -v .` ending on `ok`. | VO: "Written in current Gno: crossing functions, avl indexes, the standard GRC721 package, 15 tests." |
-| 1:15-1:22 | Back to the wall, refreshing. End card with the mainnet link and repo link. | VO: "The Last Call jam is open. Come draw a frame." Text: `gno.land/r/<address>/flickerloop` |
+| 1:15-1:22 | Back to the wall, refreshing. End card with the mainnet link and repo link. | VO: "The Last Call jam is open. Come draw a frame." Text: `gno.land/r/<address>/flickerloop3` |
 
 ## Tips
 

@@ -3,7 +3,7 @@
 import fs from "node:fs";
 import { loadLiveWall } from "../src/data/load";
 
-const realm = process.argv[2] || "gno.land/r/g1hf2y5xz26mlx88v8wu0y9ju9yytatg6cnkfgmg/flickerloop";
+const realm = process.argv[2] || "gno.land/r/g1hf2y5xz26mlx88v8wu0y9ju9yytatg6cnkfgmg/flickerloop3";
 const rpc = process.argv[3] || "https://rpc.onyx.testnets.gno.land:443";
 const wall = await loadLiveWall(rpc, realm);
 const out = { ...wall, source: "snapshot" };
