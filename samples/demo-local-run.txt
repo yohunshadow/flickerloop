@@ -1,0 +1,81 @@
+>> alice CreateLoop Steam Kettle 10 4 6
+
+(4 int)
+OK!
+GAS USED:   9032209
+>> alice AddFrame 4 \n   _\n  (_)>\n [___]
+
+(1 int)
+OK!
+GAS USED:   10009094
+>> alice AddFrame 4     ~\n   _\n  (_)>\n [___]
+
+(2 int)
+OK!
+GAS USED:   10348561
+>> alice AddFrame 4    ~ ~\n   _ ~\n  (_)>\n [___]
+
+(3 int)
+OK!
+GAS USED:   10380249
+>> alice Publish 4
+
+OK!
+GAS USED:   10619054
+>> bob Applaud 4
+
+(1 int)
+OK!
+GAS USED:   10051443
+>> carol Applaud 4
+
+(2 int)
+OK!
+GAS USED:   10292589
+>> bob Applaud 4
+
+GAS USED:   4644990
+--= Error =--
+    0  gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: errors.FmtError{format:"flickerloop: you already applauded this loop", args:[]interface {}(nil)}
+>> alice OpenJam Door Swing The tavern door swings open, one hinge at a time. 9 3 4 3
+
+(5 int)
+OK!
+GAS USED:   10404127
+>> alice DrawSlot 5 0  _____\n|  |  |\n|  |  |
+
+(2 int)
+OK!
+GAS USED:   7593745
+>> bob DrawSlot 5 1  ___\n|  |\\\n|  | |
+
+(1 int)
+OK!
+GAS USED:   7821878
+>> bob DrawSlot 5 2 second slot must fail
+
+GAS USED:   4796375
+--= Error =--
+    0  gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: errors.FmtError{format:"flickerloop: you already drew a slot in this jam", args:[]interface {}(nil)}
+>> carol DrawSlot 5 2  _\n|  |\n|  |
+
+(0 int)
+OK!
+GAS USED:   14782556
+>> alice Mint 5
+
+("5" string)
+OK!
+GAS USED:   9775606
+>> bob DrawSlot 3 0 \n\n c[_]\n========================
+
+(5 int)
+OK!
+GAS USED:   8017452
+>> carol DrawSlot 3 1 \n\n     c[_]\n========================
+
+(4 int)
+OK!
+GAS USED:   8373523

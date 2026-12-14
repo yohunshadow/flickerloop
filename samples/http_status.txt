@@ -1,0 +1,12 @@
+200 
+200 :anim/1
+200 :anim/1/strip
+200 :anim/3
+200 :anim/5
+200 :top
+200 :jams
+200 :help
+200 :anim/1/frame/3
+200 ?page=2
+200 :anim/99
+200 :zzz
