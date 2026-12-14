@@ -21,6 +21,12 @@ Realm path: `gno.land/r/<YOUR_G1_ADDRESS>/flickerloop`. Replace `<YOUR_G1_ADDRES
 
 Every state-changing function is a crossing function (`func F(cur realm, ...)`) that checks `cur.IsCurrent()` before reading the caller from `cur.Previous().Address()`, as the Gno security guide asks. Loop data is held in an unexported type and never leaves the realm as a pointer; the GRC721 `PrivateLedger` is unexported, so only `Mint` can mint.
 
+## Web player
+
+`web/` is a cinematic player for the realm: a three.js tavern hall where every gilded frame plays a loop read live from the chain (RPC `vm/qrender` on the realm's own pages, synced to the block height), and scrolling walks down the hall and dives into one frame. Below it are the filmstrip, the open jam and copyable gnokey commands; no wallet connects. See [web/README.md](web/README.md).
+
+`flickerloop2/` is the same realm with six more seeded tavern loops (`tools/seeds2.mjs`); `scripts/prepare-deploy2.sh <address>` builds `deploy/flickerloop2`.
+
 ## Files
 
 - `flickerloop/loop.gno`: the loop type, limits, validation and frame-by-height logic

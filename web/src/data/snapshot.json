@@ -1,0 +1,93 @@
+{
+ "realm": "gno.land/r/g1hf2y5xz26mlx88v8wu0y9ju9yytatg6cnkfgmg/flickerloop",
+ "height": 1854328,
+ "heightAt": 1797250429779,
+ "loops": [
+  {
+   "key": "live-1",
+   "onChain": true,
+   "id": 1,
+   "title": "Gnome Lifts a Mug",
+   "prompt": "",
+   "kind": "solo",
+   "width": 18,
+   "height": 7,
+   "publishedAt": 1853896,
+   "fps": 4,
+   "creator": "g1hf2y5xz26mlx88v8wu0y9ju9yytatg6cnkfgmg",
+   "applause": 0,
+   "minted": false,
+   "artists": [],
+   "frames": [
+    "      /\\          \n     /  \\         \n    /____\\        \n    (o  o)        \n   ( \\__/ )       \n    |    |  c[_]  \n  ==|____|======= ",
+    "      /\\          \n     /  \\         \n    /____\\        \n    (o  o)  c[_]  \n   ( \\__/ )/      \n    |    |        \n  ==|____|======= ",
+    "      /\\          \n     /  \\         \n    /____\\  c[_]  \n    (-  -)_/      \n   ( \\__/ )       \n    |    |        \n  ==|____|======= ",
+    "      /\\      ~ ~ \n     /  \\   c[_]  \n    /____\\  /     \n    (^  ^) /      \n   ( \\__/ )       \n    |    |        \n  ==|____|======= ",
+    "      /\\          \n     /  \\         \n    /____\\  c[_]  \n    (-  -)_/      \n   ( \\__/ )       \n    |    |        \n  ==|____|======= ",
+    "      /\\          \n     /  \\         \n    /____\\        \n    (o  o)  c[_]  \n   ( \\__/ )/      \n    |    |        \n  ==|____|======= "
+   ]
+  },
+  {
+   "key": "live-2",
+   "onChain": true,
+   "id": 2,
+   "title": "Lantern Over the Door",
+   "prompt": "",
+   "kind": "solo",
+   "width": 12,
+   "height": 7,
+   "publishedAt": 1853896,
+   "fps": 6,
+   "creator": "g1hf2y5xz26mlx88v8wu0y9ju9yytatg6cnkfgmg",
+   "applause": 0,
+   "minted": false,
+   "artists": [],
+   "frames": [
+    "    _||_    \n . /____\\ . \n   | /\\ |   \n - |(  )| - \n   | \\/ |   \n ' |____| ' \n    \\__/    ",
+    "    _||_    \n   /____\\   \n   |  ) |   \n   | (( |   \n   | \\/ |   \n   |____|   \n    \\__/    ",
+    "    _||_    \n . /____\\ . \n   | /\\ |   \n - |(  )| - \n   | \\/ |   \n ' |____| ' \n    \\__/    ",
+    "    _||_    \n   /____\\   \n   | (  |   \n   | )) |   \n   | \\/ |   \n   |____|   \n    \\__/    ",
+    "    _||_    \n   /____\\   \n   |    |   \n   | .. |   \n   | \\/ |   \n   |____|   \n    \\__/    ",
+    "    _||_    \n   /____\\   \n   |  ) |   \n   | (( |   \n   | \\/ |   \n   |____|   \n    \\__/    "
+   ]
+  }
+ ],
+ "jams": [
+  {
+   "key": "jam-3",
+   "id": 3,
+   "title": "Last Call",
+   "prompt": "A mug slides down the bar, left to right. Draw it where it is in your slot.",
+   "width": 24,
+   "height": 4,
+   "slots": [
+    {
+     "seam": null,
+     "artist": null
+    },
+    {
+     "seam": null,
+     "artist": null
+    },
+    {
+     "seam": null,
+     "artist": null
+    },
+    {
+     "seam": null,
+     "artist": null
+    },
+    {
+     "seam": null,
+     "artist": null
+    },
+    {
+     "seam": null,
+     "artist": null
+    }
+   ]
+  }
+ ],
+ "source": "snapshot",
+ "fetchedAt": "2026-12-14T12:13:54.490Z"
+}
