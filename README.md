@@ -2,6 +2,8 @@
 
 **Live on testnet (onyx-1):** https://onyx.testnets.gno.land/r/g1hf2y5xz26mlx88v8wu0y9ju9yytatg6cnkfgmg/flickerloop3
 
+**Web player:** https://yohunshadow.github.io/flickerloop/
+
 **Mainnet:** _to be added after the mainnet deploy_
 
 Flickerloop is a tavern wall of tiny looping films, drawn in ASCII and kept on gno.land. It is an entry for the Gnome Tavern hackathon.
